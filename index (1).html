@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mohamed – Computer Engineering Student</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="nav" aria-label="Main">
+  <a href="#top">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#works">Works</a><a href="#contact">Contact</a>
+  <button class="mode" id="mode" aria-label="Switch light and dark mode">◐</button>
+  <a class="cv" href="#">Download CV</a>
+</nav>
+
+<header class="hero" id="top">
+  <div class="wrap stage">
+    <h1 aria-label="Mohamed"><span>M</span><span>o</span><span>h</span><span>a</span><span>m</span><span>e</span><span>d</span></h1>
+    <div class="portrait"><div class="tilt" data-parallax><img src="assets/mohamed.webp" alt="Mohamed" width="652" height="609"></div></div>
+    <div class="side l">
+      <h2>Engineering smart systems</h2>
+      <p>Computer engineering student who builds with code and circuits.</p>
+    </div>
+    <div class="side r">
+      <h2>that actually <em>work.</em></h2>
+      <a class="pill" href="#works">View my work</a><a class="pill" href="#contact">Contact me</a>
+    </div>
+  </div>
+  <div class="ribbons" aria-hidden="true">
+    <div class="band a"><div class="track" data-loop><span>Software</span><i>✧</i><span>Embedded Systems</span><i>✧</i><span>Web Development</span><i>✧</i><span>Problem Solving</span><i>✧</i></div></div>
+    <div class="band b"><div class="track" data-loop><span>Python</span><i>✧</i><span>C++</span><i>✧</i><span>JavaScript</span><i>✧</i><span>Arduino</span><i>✧</i><span>SQL</span><i>✧</i></div></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="about" class="reveal">
+    <h2 class="big">About me</h2>
+    <div>
+      <div>
+        <p>I’m Mohamed, a computer engineering student who enjoys turning ideas into working systems, from code that runs on a laptop to circuits that run on a breadboard.</p>
+        <p class="muted">I learn best by building. I’m looking for internships and projects where I can contribute and keep growing.</p>
+        <div class="card edu" style="margin-top:22px"><h3>B.Sc. in Computer Engineering</h3><p class="muted" style="margin:0">Your University, Egypt. Expected graduation 2028.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills" class="reveal">
+    <h2 class="big">What I can do</h2>
+    <div class="scene" aria-hidden="true"><div class="cube"><div>Python</div><div>C++</div><div>JS</div><div>SQL</div><div>Arduino</div><div>Git</div></div></div>
+    <div class="skillgrid">
+      <div class="card"><h3>Programming</h3><ul class="tags"><li>Python</li><li>C++</li><li>JavaScript</li><li>SQL</li></ul></div>
+      <div class="card"><h3>Web</h3><ul class="tags"><li>HTML</li><li>CSS</li><li>React</li><li>Git</li></ul></div>
+      <div class="card"><h3>Hardware</h3><ul class="tags"><li>Arduino</li><li>Circuit design</li><li>Microcontrollers</li></ul></div>
+      <div class="card"><h3>Working style</h3><ul class="tags"><li>Problem solving</li><li>Teamwork</li><li>Fast learner</li></ul></div>
+    </div>
+  </section>
+
+  <section id="works" class="reveal">
+    <h2 class="big">Works</h2>
+    <div class="projects">
+      <article class="card" data-tilt><h3>Smart Home Controller</h3><p>An Arduino system that controls lights and reads temperature from a phone.</p><p class="muted">Arduino, C++, sensors</p></article>
+      <article class="card" data-tilt><h3>Student Task Tracker</h3><p>A web app that plans deadlines and tracks study time.</p><p class="muted">JavaScript, HTML, CSS</p></article>
+      <article class="card" data-tilt><h3>Algorithm Visualizer</h3><p>Animates sorting and searching step by step.</p><p class="muted">Python</p></article>
+    </div>
+  </section>
+
+  <section id="contact" class="contact reveal">
+    <h2>Let’s build something together.</h2>
+    <a class="mail" href="mailto:mohamed@example.com">mohamed@example.com</a>
+    <div class="links"><a class="pill" href="#">LinkedIn</a><a class="pill" href="#">GitHub</a><a class="pill" href="#">Download CV</a></div>
+  </section>
+</main>
+<footer>© 2026 Mohamed</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
